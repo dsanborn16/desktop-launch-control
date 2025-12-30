@@ -1,0 +1,11 @@
+# Desktop Launch Control System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# System monitoring
+psutil>=5.9.0
+
+# Serial communication with ESP32
+pyserial>=3.5
+
+# GPU monitoring (optional but recommended)
+gputil>=1.4.0
